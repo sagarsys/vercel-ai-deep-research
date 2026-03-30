@@ -1,7 +1,7 @@
 {
-  "name": "aie-feb-25-starter",
+  "name": "vercel-ai-deep-research",
   "version": "1.0.0",
-  "description": "",
+  "description": "Your Vercel AI Deep Research assistant",
   "main": "index.js",
   "scripts": {
     "dev": "tsx src/index.ts"

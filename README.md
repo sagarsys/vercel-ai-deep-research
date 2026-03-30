@@ -1,3 +1,3 @@
-# AIE Advanced Engineering Workshop Starter Project
+# Vercel AI Deep Research tool
 
-This is the starter project for the AIE Advanced Engineering Workshop.
+A simple tool that can be used to do AI Deep Research with the Vercel AI SDK
